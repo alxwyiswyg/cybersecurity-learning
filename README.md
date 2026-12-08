@@ -1,5 +1,5 @@
 # Cybersecurity Learning
  
-My personal repository for notes and projects related to cybersecurity, networking, Linux, Windows, SQL, and Python.
- 
-Currently learning through TryHackMe and practical labs while studying Information Technology in Business.
+This repository contains my notes about cybersecurity, networking, Windows, Linux, SQL, and Python.
+
+I'm currently studying Information Technology in Business and learning cybersecurity through TryHackMe.
