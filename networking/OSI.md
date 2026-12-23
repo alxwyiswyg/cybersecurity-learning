@@ -16,7 +16,7 @@ RIP (Routing Information Protocol)
 
     UDP (User Datagram Protocol) is a connectionless protocol that sends data without checking if it was received.
 
-5. Sesion - It manages communication sessions between applications by starting, maintaining, and ending them.
+5. Session - It manages communication sessions between applications by starting, maintaining, and ending them.
 
 6. Presentation - Responsible for formatting data so that other devices can understand it. It can also handle encryption and compression.
 
